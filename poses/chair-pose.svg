@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 205" role="img" aria-label="Chair Pose yoga pose line illustration">
+<rect width="300" height="205" rx="3" fill="#f5f1e8"/>
+<path d="M18 190 Q150 185 282 190" class="ground"/>
+<g fill="none" stroke="#41453f" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="150" cy="37" rx="9" ry="11"/><path d="M143 31 Q149 23 158 29" stroke-width="1.1"/>
+<path d="M150 50 Q143 65 145 82 Q147 96 150 108" stroke-width="3.1"/>
+<path d="M145 61 Q128 70 121 86 L117 101 M155 61 Q171 70 179 85 L184 100" />
+<path d="M150 108 Q138 132 140 153 L140 178 M150 108 Q163 132 160 153 L160 178" />
+M140 178 Q130 183 119 181 M160 178 Q171 183 182 181
+<path d="M145 55 Q150 52 155 55" stroke-width="1.2" opacity=".55"/>
+</g>
+<g fill="none" stroke="#899486" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M263 190 Q259 166 246 151 M255 169 Q271 163 274 151 M251 160 Q237 156 234 145 M249 176 Q235 174 229 165" class="botanical"/></g>
+<g fill="none" stroke="#b86d4d" stroke-width="1" opacity=".45"><path d="M140 48 Q150 44 160 48"/></g>
+</svg>

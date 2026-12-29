@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 205" role="img" aria-label="Cat–Cow yoga pose line illustration">
+<rect width="300" height="205" rx="3" fill="#f5f1e8"/>
+<path d="M18 190 Q150 185 282 190" class="ground"/>
+<g fill="none" stroke="#41453f" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="99" cy="89" rx="9" ry="10"/><path d="M92 83 Q99 76 107 83"/>
+<path d="M108 93 Q142 89 172 105" stroke-width="3.1"/>
+<path d="M112 94 L95 119 L82 144 M120 96 L140 119 L145 144" />
+<path d="M172 105 L191 123 L203 146 M172 105 L210 112 L236 128" />
+
+<path d="M145 55 Q150 52 155 55" stroke-width="1.2" opacity=".55"/>
+</g>
+<g fill="none" stroke="#899486" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M35 190 Q31 166 18 151 M27 169 Q43 163 46 151 M23 160 Q9 156 6 145 M21 176 Q7 174 1 165" class="botanical"/></g>
+<g fill="none" stroke="#b86d4d" stroke-width="1" opacity=".45"><path d="M140 48 Q150 44 160 48"/></g>
+</svg>

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'manawa-redesign-v20';
+const CACHE_NAME = 'manawa-png-only-v4';
 
 const CORE = [
   './',
@@ -33,7 +33,7 @@ self.addEventListener('activate', event => {
 
     await Promise.all(
       keys
-        .filter(key => (key.startsWith('manawa-png-only-') || key.startsWith('manawa-redesign-')) && key !== CACHE_NAME)
+        .filter(key => key.startsWith('manawa-png-only-') && key !== CACHE_NAME)
         .map(key => caches.delete(key))
     );
 
