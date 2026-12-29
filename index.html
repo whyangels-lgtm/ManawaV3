@@ -1,0 +1,182 @@
+
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F3EFE6">
+<meta name="description" content="MANAWA — Return to your breath. A personal, body-inclusive yoga companion.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<title>MANAWA — Return to your breath</title>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="side-rail">
+    <a class="wordmark" href="#" aria-label="MANAWA home">MANAWA<span>RETURN TO YOUR BREATH</span></a>
+    <div class="rail-rule"></div>
+    <nav class="side-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-screen="today"><span class="nav-glyph nav-today" aria-hidden="true"></span>Today</button>
+      <button class="nav-item" data-screen="practice"><span class="nav-glyph nav-practice" aria-hidden="true"></span>Practice</button>
+      <button class="nav-item" data-screen="library"><span class="nav-glyph nav-library" aria-hidden="true"></span>Library</button>
+      <button class="nav-item" data-screen="saved"><span class="nav-glyph nav-saved" aria-hidden="true"></span>Saved</button>
+      <button class="nav-item" data-screen="settings"><span class="nav-glyph nav-settings" aria-hidden="true"></span>Settings</button>
+    </nav>
+    <div class="rail-footer"><span class="little-sun">☼</span><p>A softer way<br>to come back to you.</p></div>
+  </aside>
+  <div class="main-column">
+    <header class="topbar">
+      <div class="mobile-brand">MANAWA<span>RETURN TO YOUR BREATH</span></div>
+      <div class="topbar-note">A little space, just for you.</div>
+      <div class="top-actions"><span id="online-status" class="status-dot" title="Connection status">●</span><button class="icon-btn" id="install-btn" hidden aria-label="Install MANAWA">↓</button></div>
+    </header>
+    <main id="app" tabindex="-1">
+      <section class="screen active" id="today-screen">
+        <div class="today-heading">
+          <div><p class="eyebrow" id="today-date"></p><h1>Today’s<br><em>Practice</em></h1><p class="intro">Return to your breath.</p></div>
+          <span class="leaf-mark" aria-hidden="true">♧</span>
+        </div>
+        <div class="landscape-card" aria-label="Illustrated New Zealand mountain landscape">
+          <svg viewBox="0 0 760 190" role="img" aria-label="Fine line drawing of a mountain, hills and native fern">
+            <g fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 145 Q80 133 145 145 T278 145 T410 142 T550 146 T752 139"/>
+              <path d="M155 143 L270 42 L325 91 L366 59 L482 145"/>
+              <path d="M270 42 L290 61 L305 54 L325 91 M366 59 L386 85 L401 79 L482 145"/>
+              <path d="M226 143 Q286 119 345 137 Q404 153 461 142"/>
+              <path d="M30 145 Q72 121 116 136 M530 144 Q595 120 665 139"/>
+              <path d="M75 148 Q68 118 54 96 M75 148 Q89 114 107 101 M75 148 Q57 132 36 126 M75 148 Q96 132 123 126"/>
+              <path d="M54 96 l-13 -8 m13 8 l-3 -15 m3 15 l12 -13 M107 101 l-13 -8 m13 8 l4 -16 M36 126 l-15 -3 m15 3 l-5 -12 M123 126 l15 -7"/>
+              <path d="M622 145 Q628 119 648 105 Q663 119 671 145 M648 105 Q648 88 660 77 M648 105 Q633 94 625 82 M648 105 Q665 93 680 88"/>
+            </g>
+            <circle cx="594" cy="36" r="13" fill="none" stroke="currentColor" stroke-width="1"/>
+          </svg>
+        </div>
+
+        <section class="maramataka-card luna-card" aria-label="The Moon and its reflection">
+          <div class="luna-header">
+            <div>
+              <p class="eyebrow">Luna · The moon today</p>
+              <p class="maramataka-copy">A moment to notice the moon.</p>
+              <p class="luna-phase-line">
+                <strong id="moon-phase">Finding the Moon phase…</strong>
+                <span id="moon-illumination"></span>
+              </p>
+            </div>
+            <div class="moon" id="moon-visual" aria-hidden="true">☾</div>
+          </div>
+        
+          <div class="luna-guidance">
+            <p class="eyebrow" id="moon-theme">Moon reflection</p>
+            <p id="maramataka-guidance">Notice where the Moon is in its cycle.</p>
+          </div>
+        
+          <small class="luna-source">
+            Moon phase estimated for around midday in Aotearoa. Themes are MANAWA reflections,
+            not readings for a named maramataka night.
+          </small>
+        </section>
+        
+        <div class="daily-intention">
+          <p class="eyebrow">Today’s intention</p>
+          <p id="daily-intention-text">I meet this moment as it is.</p>
+        </div>
+        <div class="practice-card">
+          <div class="practice-card-head"><div><p class="eyebrow">Your daily practice</p><h2>Grounded Morning Flow</h2></div><span class="card-sprig">✳</span></div>
+          <p class="practice-description">Breath, hips and gentle strength</p>
+          <p class="practice-sub">A considered sequence to create space without asking for intensity.</p>
+          <div class="feeling-line"><label>How are you feeling today? <small>(optional)</small></label></div>
+          <div class="choice-grid" id="feeling-choices">
+            <button class="choice selected" data-feeling="grounded">Grounded</button><button class="choice" data-feeling="energised">Energised</button><button class="choice" data-feeling="stiff">Stiff</button><button class="choice" data-feeling="tender">Tender</button><button class="choice" data-feeling="unsettled">Unsettled</button><button class="choice" data-feeling="sleepy">Sleepy</button>
+          </div>
+          <div class="duration-row"><label for="today-duration">Time available</label><select id="today-duration"><option value="10">10 minutes</option><option value="15" selected>15 minutes</option><option value="20">20 minutes</option><option value="30">30 minutes</option><option value="45">45 minutes</option></select></div>
+          <button class="primary-btn" id="create-today">Begin practice <span>↗</span></button>
+        </div>
+        <p class="micro-note">No streaks. No pressure. Just a little time for you.</p>
+      </section>
+
+      <section class="screen" id="practice-screen">
+        <p class="eyebrow">Build a practice</p><h1>What would feel<br><em>good today?</em></h1>
+        <p class="intro">Shape a practice around the body and energy you have today.</p>
+        <section class="sequence-library-block"><div class="section-heading"><div><p class="eyebrow">Learn the traditional patterns</p><h2>Yoga sequences & flows</h2></div></div><p class="sequence-intro">Recognised sequences, clearly labelled adaptations, and MANAWA-created flows.</p><div class="sequence-cards"><article class="sequence-card"><span class="sequence-symbol sun-symbol">☼</span><div><h3>Sun Salutation</h3><p>Surya Namaskar · warming flow</p><small>Accessible adaptation</small></div><button data-sequence="sun" aria-label="Choose Sun Salutation">Explore →</button></article><article class="sequence-card"><span class="sequence-symbol moon-symbol">☾</span><div><h3>Moon Salutation</h3><p>Chandra Namaskar · grounding flow</p><small>Inspired variation</small></div><button data-sequence="moon" aria-label="Choose Moon Salutation">Explore →</button></article><article class="sequence-card"><span class="sequence-symbol flow-symbol">〰</span><div><h3>Gentle Vinyasa</h3><p>Breath-led movement</p><small>MANAWA-created flow</small></div><button data-sequence="vinyasa" aria-label="Choose Gentle Vinyasa">Explore →</button></article></div></section>
+        <div class="form-card">
+          <div class="form-block"><label>How are you feeling?</label><div class="choice-grid compact" id="practice-feelings">
+            <button class="choice selected" data-feeling="grounded">Grounded</button><button class="choice" data-feeling="energised">Energised</button><button class="choice" data-feeling="stiff">Stiff</button><button class="choice" data-feeling="tender">Tender</button><button class="choice" data-feeling="unsettled">Unsettled</button><button class="choice" data-feeling="sleepy">Sleepy</button>
+          </div></div>
+          <div class="form-block"><label for="practice-duration">Time available</label><select id="practice-duration"><option>5</option><option>10</option><option selected>15</option><option>20</option><option>30</option><option>45</option><option>60</option></select></div>
+          <div class="form-block"><label for="practice-intensity">Intensity</label><select id="practice-intensity"><option value="gentle">Gentle</option><option value="steady" selected>Steady</option><option value="strong">Strong</option></select></div>
+          <div class="form-block"><label>Available props</label><div class="choice-grid compact" id="prop-choices">
+            <button class="choice selected" data-prop="mat">Mat</button><button class="choice" data-prop="blocks">Blocks</button><button class="choice" data-prop="strap">Strap</button><button class="choice" data-prop="bolster">Bolster</button><button class="choice" data-prop="blanket">Blanket</button><button class="choice" data-prop="chair">Chair</button>
+          </div></div>
+          <div class="form-block practice-mode-block"><label>Choose how to practise</label>
+            <div class="practice-mode-grid">
+              <button type="button" class="practice-mode selected" data-practice-mode="dynamic"><strong>Create for me</strong><small>Build a practice around how you feel today.</small></button>
+              <button type="button" class="practice-mode" data-practice-mode="curated"><strong>Ready-made practices</strong><small>Choose a considered class or recognised yoga flow.</small></button>
+            </div>
+          </div>
+          <div id="curated-practice-list" class="curated-practice-list" hidden>
+            <p class="eyebrow">Ready when you are</p>
+            <div class="curated-practice-grid">
+              <button type="button" class="curated-practice" data-curated="morning"><strong>Morning Wake-Up</strong><small>Warm, steady movement · 15–30 min</small></button>
+              <button type="button" class="curated-practice" data-curated="evening"><strong>Evening Wind Down</strong><small>Gentle, grounding · 10–30 min</small></button>
+              <button type="button" class="curated-practice" data-curated="sun"><strong>Sun Salutation</strong><small>Accessible Surya Namaskar adaptation · 10–20 min</small></button>
+              <button type="button" class="curated-practice" data-curated="moon"><strong>Moon Salutation</strong><small>Chandra Namaskar-inspired flow · 10–20 min</small></button>
+              <button type="button" class="curated-practice" data-curated="vinyasa"><strong>Gentle Vinyasa</strong><small>Breath-led flowing practice · 15–30 min</small></button>
+              <button type="button" class="curated-practice" data-curated="restorative"><strong>Restorative Reset</strong><small>Supported rest and release · 20–30 min</small></button>
+            </div>
+          </div>
+          <button class="primary-btn" id="generate-practice">Find my practice <span>↗</span></button>
+        </div>
+        <div id="practice-result" class="result-panel" hidden></div>
+      </section>
+
+      <section class="screen" id="library-screen">
+        <p class="eyebrow">Explore gently</p><h1>Pose <em>Library</em></h1><p class="intro">Explore each pose with its Sanskrit name, guidance, benefits and thoughtful adaptations.</p>
+        <div class="search-wrap"><input id="pose-search" type="search" placeholder="⌕  Search poses…" aria-label="Search poses"></div>
+        <div class="filter-row"><button class="filter active" data-filter="all">All poses</button><button class="filter" data-filter="standing">Standing</button><button class="filter" data-filter="seated">Seated</button><button class="filter" data-filter="floor">On the floor</button><button class="filter" data-filter="restorative">Restorative</button></div>
+        <div id="pose-list" class="pose-list"></div>
+      </section>
+
+      <section class="screen" id="saved-screen">
+        <p class="eyebrow">Your personal space</p><h1><em>Saved</em></h1><p class="intro">Keep the poses and practices you want to return to.</p>
+        <div class="saved-tabs"><button class="filter active" data-saved="favourites">Poses</button><button type="button" class="filter" data-saved="practices">Practices</button>
+<button type="button" class="filter" data-saved="history">History</button>
+<button class="filter" data-saved="excluded">Excluded</button></div>
+        <div id="saved-list" class="pose-list"></div>
+      </section>
+
+      <section class="screen" id="settings-screen">
+        <p class="eyebrow">Make it yours</p><h1>Your <em>Settings</em></h1><p class="intro">A few small choices to make this space feel right.</p>
+        <div class="settings-card">
+          <div class="setting-row"><div><strong>Opening ritual</strong><small>Show the quiet welcome when MANAWA opens for the first time.</small></div><label class="switch"><input type="checkbox" id="ritual-setting" checked><span></span></label></div>
+          <div class="setting-row"><div><strong>Voice guidance</strong><small>Optional spoken pose instructions</small></div><label class="switch"><input type="checkbox" id="voice-setting"><span></span></label></div>
+          <div class="setting-row"><div><strong>Default practice length</strong><small>Used when creating a daily practice</small></div><select id="default-duration"><option>5</option><option>10</option><option selected>15</option><option>20</option><option>30</option><option>45</option><option>60</option></select></div>
+          <div class="setting-row"><div><strong>Reduce motion</strong><small>Keep transitions subtle</small></div><label class="switch"><input type="checkbox" id="motion-setting"><span></span></label></div>
+          <div class="setting-row"><div><strong>Local data</strong><small>Your preferences and practice history stay on this device.</small></div><button class="text-btn" id="export-data">Export</button></div>
+          <div class="setting-row"><div><strong>Restore data</strong><small>Import a previous MANAWA backup.</small></div><label class="text-btn file-label">Import<input type="file" id="import-data" accept="application/json"></label></div>
+        </div>
+        <p class="safety-note">Move with care. Stop if you feel pain, dizziness or unusual symptoms. These practices are general education, not medical advice.</p>
+        <p class="micro-note" id="app-version">MANAWA · Offline-ready personal yoga</p>
+      </section>
+    </main>
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-screen="today"><span class="nav-glyph nav-today">◦</span>Today</button><button class="nav-item" data-screen="practice"><span class="nav-glyph nav-practice">◦</span>Practice</button><button class="nav-item" data-screen="library"><span class="nav-glyph nav-library">◦</span>Library</button><button class="nav-item" data-screen="saved"><span class="nav-glyph nav-saved">◦</span>Saved</button><button class="nav-item" data-screen="settings"><span class="nav-glyph nav-settings">◦</span>Settings</button>
+    </nav>
+  </div>
+</div>
+
+<dialog id="welcome-dialog" class="welcome-dialog"><div class="welcome-inner"><div class="welcome-wordmark">MANAWA</div><p class="welcome-tag">RETURN TO YOUR BREATH.</p><div class="welcome-fern">❧</div><blockquote>“Begin where the<br>breath already is.”</blockquote><p class="welcome-intention">Today’s intention<br><span>Move with what is here.</span></p><button class="primary-btn" id="enter-quietly">Enter quietly <span>↗</span></button><label class="welcome-check"><input type="checkbox" id="skip-ritual"> Do not show this again</label></div></dialog>
+<dialog id="pose-dialog" class="detail-dialog"><button class="dialog-close" id="close-pose" aria-label="Close">×</button><div id="pose-detail"></div></dialog>
+<dialog id="player-dialog" class="player-dialog"><button class="dialog-close" id="close-player" aria-label="Close">×</button><div id="player-content"></div></dialog>
+<audio id="practice-welcome-audio" src="audio/manawa-welcome.mp3" preload="none"></audio>
+  <div id="toast" role="status" aria-live="polite"></div>
+<script src="data/poses.js"></script>
+<script src="data/sequences.js"></script>
+<script src="data/yoga-sequences.js"></script>
+<script src="data/maramataka.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
